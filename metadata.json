@@ -1,0 +1,8 @@
+{
+  "name": "ISA Premium Tailored Trousers",
+  "description": "A luxury e-commerce platform for men's pants, featuring custom-made options, B2B wholesale portals, and an integrated AI fashion consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
